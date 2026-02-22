@@ -168,24 +168,11 @@ def recommend_duaa(user_input, df, duaa_embeddings, model):
     return df.iloc[best_index]
 
 
-def get_ramadan_greeting():
-    return random.choice([
-        "Ramadan Mubarak 🌙",
-        "Ramadan Kareem 🤲",
-        "Blessed Ramadan ✨",
-        "Peace be upon you 🕌"
-    ])
 
 
 # ================= MAIN =================
 def main():
     add_ramadan_style()
-
-    # ===== SIDEBAR =====
-    with st.sidebar:
-        st.markdown(f"## {get_ramadan_greeting()}")
-        st.info("Express your feeling and receive a matching duaa.")
-
     # ===== HERO =====
     st.markdown("""
     <div class="hero">
