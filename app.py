@@ -185,7 +185,7 @@ def main():
     # ===== INPUT =====
     user_input = st.text_input(
         "",
-        placeholder="e.g., I feel grateful, I need sabr, I am anxious...",
+        placeholder="e.g., I feel grateful, I need patience, I am anxious...",
         label_visibility="collapsed"
     )
 
